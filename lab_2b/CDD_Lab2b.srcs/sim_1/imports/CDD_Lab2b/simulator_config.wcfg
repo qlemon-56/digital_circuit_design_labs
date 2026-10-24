@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="TENS_SEVEN_SEGMENT_DISPLAY_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="TENS_SEVEN_SEGMENT_DISPLAY_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="3,450.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="3,787.782 ns"></ZoomEndTime>
+      <Cursor1Time time="3,650.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="241"></NameColumnWidth>
+      <ValueColumnWidth column_width="90"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="24" />
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/osc" type="logic">
+      <obj_property name="ElementShortName">osc</obj_property>
+      <obj_property name="ObjectShortName">osc</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/count/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider14">
+      <obj_property name="label">Inputs</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/pb_1" type="logic">
+      <obj_property name="ElementShortName">pb_1</obj_property>
+      <obj_property name="ObjectShortName">pb_1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/pb_2" type="logic">
+      <obj_property name="ElementShortName">pb_2</obj_property>
+      <obj_property name="ObjectShortName">pb_2</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider13">
+      <obj_property name="label">Outputs</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/seven_seg_out_units" type="array">
+      <obj_property name="ElementShortName">seven_seg_out_units[6:0]</obj_property>
+      <obj_property name="ObjectShortName">seven_seg_out_units[6:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+      <obj_property name="Reversed">false</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/seven_seg_out_tens" type="array">
+      <obj_property name="ElementShortName">seven_seg_out_tens[6:0]</obj_property>
+      <obj_property name="ObjectShortName">seven_seg_out_tens[6:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/units_counter_out" type="array">
+      <obj_property name="ElementShortName">units_counter_out[3:0]</obj_property>
+      <obj_property name="ObjectShortName">units_counter_out[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/tens_counter_out" type="array">
+      <obj_property name="ElementShortName">tens_counter_out[3:0]</obj_property>
+      <obj_property name="ObjectShortName">tens_counter_out[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider108">
+      <obj_property name="label">Debouncer</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/debouncer_en" type="logic">
+      <obj_property name="ElementShortName">debouncer_en</obj_property>
+      <obj_property name="ObjectShortName">debouncer_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/debouncer_rst" type="logic">
+      <obj_property name="ElementShortName">debouncer_rst</obj_property>
+      <obj_property name="ObjectShortName">debouncer_rst</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider63">
+      <obj_property name="label">Counter</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/count/en" type="logic">
+      <obj_property name="ElementShortName">en</obj_property>
+      <obj_property name="ObjectShortName">en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/count/en_ten" type="logic">
+      <obj_property name="ElementShortName">en_ten</obj_property>
+      <obj_property name="ObjectShortName">en_ten</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/count/counter_tens_out" type="array">
+      <obj_property name="ElementShortName">counter_tens_out[3:0]</obj_property>
+      <obj_property name="ObjectShortName">counter_tens_out[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/count/counter_units_out" type="array">
+      <obj_property name="ElementShortName">counter_units_out[3:0]</obj_property>
+      <obj_property name="ObjectShortName">counter_units_out[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider105">
+      <obj_property name="label">Tens decode</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/tens_decoder/decoder_input" type="array">
+      <obj_property name="ElementShortName">decoder_input[3:0]</obj_property>
+      <obj_property name="ObjectShortName">decoder_input[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/tens_decoder/decoder_output" type="array">
+      <obj_property name="ElementShortName">decoder_output[6:0]</obj_property>
+      <obj_property name="ObjectShortName">decoder_output[6:0]</obj_property>
+      <obj_property name="Reversed">false</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider70">
+      <obj_property name="label">Units decode</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/units_decoder/decoder_input" type="array">
+      <obj_property name="ElementShortName">decoder_input[3:0]</obj_property>
+      <obj_property name="ObjectShortName">decoder_input[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TENS_SEVEN_SEGMENT_DISPLAY_tb/UUT/units_decoder/decoder_output" type="array">
+      <obj_property name="ElementShortName">decoder_output[6:0]</obj_property>
+      <obj_property name="ObjectShortName">decoder_output[6:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+</wave_config>
