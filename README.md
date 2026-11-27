@@ -11,3 +11,7 @@
 **Lab 2** - > Designing 4 bit counters & a 7 segment decoder
 - Designing a 4 bit unlimited counter
 - Learning difference between synchronous and asynchronous reset, enable and no enable components
+
+**Lab 3** - > Worked with memories and state machines
+- Generated fibonacci numbers by incrementing an address counter and displaying the value from a ROM
+- Generated fibonacci numbers using a datapath and control logic (Generated next number as sum of previous numbers)
