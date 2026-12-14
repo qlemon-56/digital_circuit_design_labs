@@ -1,0 +1,332 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xFA445E2E752ED92",
+      "device": "xc7z020clg484-1",
+      "gen_directory": "../../../../CDD_Lab3b.gen/sources_1/bd/Fibonacci",
+      "name": "Fibonacci",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2023.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "Control_0": "",
+      "Datapath_0": "",
+      "Debouncer_RST": "",
+      "Debouncer_NXT": ""
+    },
+    "ports": {
+      "clk": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "Fibonacci_clk",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "rst": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "nxt": {
+        "direction": "I"
+      },
+      "Fib_Out": {
+        "direction": "O",
+        "left": "15",
+        "right": "0"
+      }
+    },
+    "components": {
+      "Control_0": {
+        "vlnv": "xilinx.com:module_ref:Control:1.0",
+        "ip_revision": "1",
+        "xci_name": "Fibonacci_Control_0_0",
+        "xci_path": "ip\\Fibonacci_Control_0_0\\Fibonacci_Control_0_0.xci",
+        "inst_hier_path": "Control_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "Control",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "rst",
+                "value_src": "constant"
+              },
+              "CLK_DOMAIN": {
+                "value": "Fibonacci_clk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "nxt": {
+            "direction": "I"
+          },
+          "mem_wr": {
+            "direction": "O"
+          },
+          "Mem_Addr": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "r1_en": {
+            "direction": "O"
+          },
+          "r2_en": {
+            "direction": "O"
+          },
+          "out_en": {
+            "direction": "O"
+          },
+          "Mux_Sel": {
+            "direction": "O",
+            "left": "1",
+            "right": "0"
+          }
+        }
+      },
+      "Datapath_0": {
+        "vlnv": "xilinx.com:module_ref:Datapath:1.0",
+        "ip_revision": "1",
+        "xci_name": "Fibonacci_Datapath_0_0",
+        "xci_path": "ip\\Fibonacci_Datapath_0_0\\Fibonacci_Datapath_0_0.xci",
+        "inst_hier_path": "Datapath_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "Datapath",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "rst",
+                "value_src": "constant"
+              },
+              "CLK_DOMAIN": {
+                "value": "Fibonacci_clk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "mem_wr": {
+            "direction": "I"
+          },
+          "Mem_Addr": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "r1_en": {
+            "direction": "I"
+          },
+          "r2_en": {
+            "direction": "I"
+          },
+          "out_en": {
+            "direction": "I"
+          },
+          "Mux_Sel": {
+            "direction": "I",
+            "left": "1",
+            "right": "0"
+          },
+          "Fib_Out": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          }
+        }
+      },
+      "Debouncer_RST": {
+        "vlnv": "xilinx.com:module_ref:Debouncer:1.0",
+        "ip_revision": "1",
+        "xci_name": "Fibonacci_Debouncer_0_1",
+        "xci_path": "ip\\Fibonacci_Debouncer_0_1\\Fibonacci_Debouncer_0_1.xci",
+        "inst_hier_path": "Debouncer_RST",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "Debouncer",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "CLK": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "Fibonacci_clk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "Sig": {
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "Deb_Sig": {
+            "direction": "O"
+          }
+        }
+      },
+      "Debouncer_NXT": {
+        "vlnv": "xilinx.com:module_ref:Debouncer:1.0",
+        "ip_revision": "1",
+        "xci_name": "Fibonacci_Debouncer_1_1",
+        "xci_path": "ip\\Fibonacci_Debouncer_1_1\\Fibonacci_Debouncer_1_1.xci",
+        "inst_hier_path": "Debouncer_NXT",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "Debouncer",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "CLK": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "Fibonacci_clk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "Sig": {
+            "direction": "I"
+          },
+          "Deb_Sig": {
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "nets": {
+      "Control_0_Mem_Addr": {
+        "ports": [
+          "Control_0/Mem_Addr",
+          "Datapath_0/Mem_Addr"
+        ]
+      },
+      "Control_0_Mux_Sel": {
+        "ports": [
+          "Control_0/Mux_Sel",
+          "Datapath_0/Mux_Sel"
+        ]
+      },
+      "Control_0_mem_wr": {
+        "ports": [
+          "Control_0/mem_wr",
+          "Datapath_0/mem_wr"
+        ]
+      },
+      "Control_0_out_en": {
+        "ports": [
+          "Control_0/out_en",
+          "Datapath_0/out_en"
+        ]
+      },
+      "Control_0_r1_en": {
+        "ports": [
+          "Control_0/r1_en",
+          "Datapath_0/r1_en"
+        ]
+      },
+      "Control_0_r2_en": {
+        "ports": [
+          "Control_0/r2_en",
+          "Datapath_0/r2_en"
+        ]
+      },
+      "Datapath_0_Fib_Out": {
+        "ports": [
+          "Datapath_0/Fib_Out",
+          "Fib_Out"
+        ]
+      },
+      "Debouncer_0_Deb_Sig": {
+        "ports": [
+          "Debouncer_RST/Deb_Sig",
+          "Datapath_0/rst",
+          "Control_0/rst"
+        ]
+      },
+      "Debouncer_1_Deb_Sig": {
+        "ports": [
+          "Debouncer_NXT/Deb_Sig",
+          "Control_0/nxt"
+        ]
+      },
+      "clk_0_1": {
+        "ports": [
+          "clk",
+          "Datapath_0/clk",
+          "Debouncer_RST/CLK",
+          "Debouncer_NXT/CLK",
+          "Control_0/clk"
+        ]
+      },
+      "nxt_0_1": {
+        "ports": [
+          "nxt",
+          "Debouncer_NXT/Sig"
+        ]
+      },
+      "rst_0_1": {
+        "ports": [
+          "rst",
+          "Debouncer_RST/Sig"
+        ]
+      }
+    }
+  }
+}

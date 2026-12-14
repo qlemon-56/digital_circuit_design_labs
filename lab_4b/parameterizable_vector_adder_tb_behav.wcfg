@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="parameterizable_vector_adder_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="parameterizable_vector_adder_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="135.301 ns"></ZoomEndTime>
+      <Cursor1Time time="141.894 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="214"></NameColumnWidth>
+      <ValueColumnWidth column_width="102"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="10" />
+   <wvobject type="divider" fp_name="divider97">
+      <obj_property name="label">Inputs</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/parameterizable_vector_adder_tb/A" type="array">
+      <obj_property name="ElementShortName">A[23:0]</obj_property>
+      <obj_property name="ObjectShortName">A[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/parameterizable_vector_adder_tb/B" type="array">
+      <obj_property name="ElementShortName">B[23:0]</obj_property>
+      <obj_property name="ObjectShortName">B[23:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider99">
+      <obj_property name="label">Outputs</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/parameterizable_vector_adder_tb/S" type="array">
+      <obj_property name="ElementShortName">S[23:0]</obj_property>
+      <obj_property name="ObjectShortName">S[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/parameterizable_vector_adder_tb/Overflow" type="array">
+      <obj_property name="ElementShortName">Overflow[2:0]</obj_property>
+      <obj_property name="ObjectShortName">Overflow[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/parameterizable_vector_adder_tb/tests_vector" type="array">
+      <obj_property name="ElementShortName">tests_vector[0:7]</obj_property>
+      <obj_property name="ObjectShortName">tests_vector[0:7]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider98">
+      <obj_property name="label">Generics</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/parameterizable_vector_adder_tb/num_comps" type="other">
+      <obj_property name="ElementShortName">num_comps</obj_property>
+      <obj_property name="ObjectShortName">num_comps</obj_property>
+   </wvobject>
+   <wvobject fp_name="/parameterizable_vector_adder_tb/size_comps" type="other">
+      <obj_property name="ElementShortName">size_comps</obj_property>
+      <obj_property name="ObjectShortName">size_comps</obj_property>
+   </wvobject>
+</wave_config>

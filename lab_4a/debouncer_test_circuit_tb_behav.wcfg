@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="debouncer_test_circuit_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="debouncer_test_circuit_tb" />
+            <top_module name="digeng" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="43.540 ns"></ZoomStartTime>
+      <ZoomEndTime time="348.049 ns"></ZoomEndTime>
+      <Cursor1Time time="167.060 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="207"></NameColumnWidth>
+      <ValueColumnWidth column_width="102"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="14" />
+   <wvobject fp_name="/debouncer_test_circuit_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/debouncer_test_circuit_tb/en_btn" type="logic">
+      <obj_property name="ElementShortName">en_btn</obj_property>
+      <obj_property name="ObjectShortName">en_btn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/debouncer_test_circuit_tb/rst_btn" type="logic">
+      <obj_property name="ElementShortName">rst_btn</obj_property>
+      <obj_property name="ObjectShortName">rst_btn</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider53">
+      <obj_property name="label">Xilinx Debouncer</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/debouncer_test_circuit_tb/UUT/xil_debouncer/deb_sig" type="logic">
+      <obj_property name="ElementShortName">deb_sig</obj_property>
+      <obj_property name="ObjectShortName">deb_sig</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider54">
+      <obj_property name="label">Parameterizable debouncer</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/debouncer_test_circuit_tb/UUT/param_debouncer/deb_sig" type="logic">
+      <obj_property name="ElementShortName">deb_sig</obj_property>
+      <obj_property name="ObjectShortName">deb_sig</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider61">
+      <obj_property name="label">Test Circuit</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/debouncer_test_circuit_tb/UUT/en1" type="logic">
+      <obj_property name="ElementShortName">en1</obj_property>
+      <obj_property name="ObjectShortName">en1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/debouncer_test_circuit_tb/UUT/en2" type="logic">
+      <obj_property name="ElementShortName">en2</obj_property>
+      <obj_property name="ObjectShortName">en2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/debouncer_test_circuit_tb/UUT/led" type="array">
+      <obj_property name="ElementShortName">led[7:0]</obj_property>
+      <obj_property name="ObjectShortName">led[7:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider22">
+      <obj_property name="label">LED Groups</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="vbus73" type="vbus">
+      <obj_property name="label">LED(7to4)</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/debouncer_test_circuit_tb/UUT/led[7]" type="logic">
+         <obj_property name="ElementShortName">[7]</obj_property>
+         <obj_property name="ObjectShortName">[7]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/debouncer_test_circuit_tb/UUT/led[6]" type="logic">
+         <obj_property name="ElementShortName">[6]</obj_property>
+         <obj_property name="ObjectShortName">[6]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/debouncer_test_circuit_tb/UUT/led[5]" type="logic">
+         <obj_property name="ElementShortName">[5]</obj_property>
+         <obj_property name="ObjectShortName">[5]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/debouncer_test_circuit_tb/UUT/led[4]" type="logic">
+         <obj_property name="ElementShortName">[4]</obj_property>
+         <obj_property name="ObjectShortName">[4]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="vbus78" type="vbus">
+      <obj_property name="label">LED(3to0)</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/debouncer_test_circuit_tb/UUT/led[3]" type="logic">
+         <obj_property name="ElementShortName">[3]</obj_property>
+         <obj_property name="ObjectShortName">[3]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/debouncer_test_circuit_tb/UUT/led[2]" type="logic">
+         <obj_property name="ElementShortName">[2]</obj_property>
+         <obj_property name="ObjectShortName">[2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/debouncer_test_circuit_tb/UUT/led[1]" type="logic">
+         <obj_property name="ElementShortName">[1]</obj_property>
+         <obj_property name="ObjectShortName">[1]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/debouncer_test_circuit_tb/UUT/led[0]" type="logic">
+         <obj_property name="ElementShortName">[0]</obj_property>
+         <obj_property name="ObjectShortName">[0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
