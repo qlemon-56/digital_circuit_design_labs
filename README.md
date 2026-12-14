@@ -15,3 +15,7 @@
 **Lab 3** - > Worked with memories and state machines
 - Generated fibonacci numbers by incrementing an address counter and displaying the value from a ROM
 - Generated fibonacci numbers using a datapath and control logic (Generated next number as sum of previous numbers)
+
+**Lab 4** - > Designed a debouncer test circuit and worked with parameterizable components
+- Created a parameterizable vector adder
+- Built a debouncer test circuit to compare a parameterizable debouncer and a Xilinx debouncer
